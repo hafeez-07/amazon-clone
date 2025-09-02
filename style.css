@@ -1,0 +1,397 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: arial;
+}
+
+.navbar {
+  height: 60px;
+  background-color: #0f1111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly; /* so that all the boxes inside have even space in between */
+}
+
+.nav-logo {
+  height: 50px;
+  width: 100px;
+}
+
+.logo {
+  height: 50px;
+  width: 90px;
+  background-image: url("./images/amazon_logo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.border {
+  border: 2px solid transparent;
+  display: inline-block;
+  padding: 5px;
+}
+
+.border:hover {
+  border: 2px solid white;
+}
+
+/* box2 */
+
+.nav-address {
+  padding: 5px;
+}
+
+.nav-icon {
+  display: flex;
+}
+
+.address-first {
+  color: #cccccc;
+  font-size: 0.7rem;
+  margin-left: 15px;
+}
+
+.address-second {
+  color: #ffffff;
+  font-size: 1rem;
+  margin-left: 5px;
+}
+
+/* box3 */
+.nav-search {
+  display: flex;
+  width: 800px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-icon {
+  background-color: rgb(240, 183, 52);
+  width: 49px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  font-size: 1.2rem;
+  color: rgb(52, 47, 47);
+}
+
+.nav-search-dropdown {
+  width: 52px;
+  height: 40px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  text-align: center;
+  border: none;
+  background-color: #e6e6e6;
+}
+
+.nav-input-textbox {
+  width: 700px;
+  height: 40px;
+  font-size: 1rem;
+  border: none;
+}
+
+.nav-search:hover {
+  outline: 3px solid orange;
+  border-radius: 5px;
+}
+
+/* box4 */
+
+.nav-signin {
+  padding: 8px;
+}
+
+.nav-signin-line1 {
+  font-size: 12px;
+}
+
+.nav-signin-line2 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* box5 */
+
+.nav-orders {
+  padding: 5px;
+}
+
+.nav-orders-line1 {
+  font-size: 12px;
+}
+
+.nav-orders-line2 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nav-cart {
+  display: flex;
+  padding: 5px;
+}
+
+.nav-cart i {
+  font-size: 30px;
+}
+
+.nav-cart p {
+  align-self: flex-end;
+}
+
+/* panel */
+
+.panel {
+  background-color: #232f3e;
+  color: #ffffff;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-size: 14px;
+}
+
+.panel-all {
+  display: flex;
+  font-weight: 700;
+  text-align: center;
+}
+
+.panel-all i {
+  font-size: 20px;
+  margin-right: 5px;
+}
+
+.panel p {
+  display: inline;
+}
+
+.panel-options {
+  width: 95%;
+}
+
+.panel-options p {
+  margin: auto 10px;
+}
+
+/* hero-section */
+
+.hero-section {
+  background-image: url("./images/hero-section.jpg");
+  background-size: cover;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-message {
+  height: 40px;
+  width: 95vw;
+  background-color: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.hero-message a {
+  color: #2162a1;
+  text-decoration: none;
+}
+
+/* shopping boxes */
+
+.layout-section {
+  background-color: #e3e6e6;
+  height: 900px;
+  margin-bottom: 60px; /* Prevent overlap with footer-panel1 */
+}
+
+.shopping-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  margin-bottom: 40px; /* Extra space before footer-panel1 */
+}
+
+.box {
+  height: 420px;
+  width: 23%;
+  /* max-width: 300px; */
+  background-color: white;
+  padding: 20px 0px 15px;
+}
+
+.box-image {
+  height: 300px;
+  width: 300px;
+  background-size: cover;
+  margin: 15px 0px;
+}
+
+.box-content {
+  margin-left: 25px;
+}
+
+.box-content a {
+  font-size: 13px;
+  text-decoration: none;
+  color: #2162a1;
+}
+
+/* footer */
+
+.footer-panel1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 49px;
+  color: #ffffff;
+  background-color: #37475a;
+  position: relative;
+  z-index: 2;
+}
+
+.footer-panel2 {
+  background-color: #222f3d;
+  color: white;
+  height: 320px;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 50px 150px 0px 150px;
+}
+
+/* ul{
+    margin-top:100px;
+} */
+
+ul a {
+  display: block;
+  color: #dddddd;
+  text-decoration: none;
+  margin: 8px 0px;
+  font-size: 14px;
+}
+
+ul p {
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.footer-panel3 {
+  height: 70px;
+  color: white;
+  background-color: #222f3d;
+  border-top: 0.1px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-panel4 {
+  height: 78px;
+  background-color: #131a22;
+  color: #dddddd;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 12px;
+}
+
+.footer-panel4-line1 {
+  margin-bottom: 5px;
+}
+
+.footer-panel4-line1 a {
+  margin-right: 15px;
+}
+
+/*****************************/
+/* Make layout-section and shopping boxes flexible */
+.layout-section {
+  background-color: #e3e6e6;
+  padding: 20px 0;
+}
+
+.shopping-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 20px; /* space between boxes */
+}
+
+.box {
+  height: auto; /* allow height to adjust */
+  width: 23%;
+  min-width: 250px; /* prevent too small boxes */
+  background-color: white;
+  padding: 20px 0;
+  box-sizing: border-box;
+}
+
+.box-image {
+  height: 300px;
+  width: 100%; /* fill the box */
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Box content */
+.box-content {
+  padding: 10px;
+}
+
+.box-content a {
+  font-size: 13px;
+  text-decoration: none;
+  color: #2162a1;
+}
+
+/* Media queries for smaller screens */
+@media (max-width: 1024px) {
+  .box {
+    width: 45%; /* 2 boxes per row */
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-search {
+    width: 60%; /* smaller search bar */
+    flex-wrap: wrap;
+  }
+
+  .shopping-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    width: 90%; /* full width on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-search {
+    width: 100%;
+  }
+
+  .box-image {
+    height: 200px; /* smaller images for mobile */
+  }
+}
